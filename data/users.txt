@@ -1,0 +1,12 @@
+# role;id;login;salt;hash;fullName;phone;active;extra1;extra2
+ADMIN;1;admin;Qm7xT2pL9sVd4KzA;4b8cfcb340cd70e608d84fb977a77e0ac5ca82f55e11a6c204e85d6dbde12a89;Иванова Анна Сергеевна;+375291112233;1;Администратор;01.09.2024
+MANAGER;2;manager;h8RfW1cN5yUe3JbG;e347c2820a03ac2a7f0113f352a4668da1a7dbd3846454e9223e5034a77ee368;Петрова Ольга Николаевна;+375291234567;1;Управляющий;01.09.2025
+CLIENT;3;client;Lp4sZ9vK2dXq7MtE;fd4f7f4781fa1ce0e0c61f72829a8bd04185af926491df55959457311ffb09a3;Сидорова Мария Игоревна;+375447654321;1;5.00;12.03.2026
+CLIENT;4;kovaleva;mXzJyX8KUdSnDyjz;9da8d4b4e741593126ef05a71ba0e870955e30d1a5b675762a2f4c7ad2120e01;Ковалёва Екатерина Андреевна;+375296541278;1;10.00;20.01.2026
+CLIENT;5;novik;84TsZ4wozGZAiAGx;229ab271b4740daae7f724cdfc5153064ad7820d8d0bbc5f88819672a1739c39;Новик Татьяна Владимировна;+375333218845;1;0.00;03.06.2026
+CLIENT;6;zhukov;hZxBXuhDBRWFLXLn;993cae7e330528e15f6fbc099e64eaba5c35be6a23ac823b10bb2743a70b2ccf;Жуков Артём Сергеевич;+375257894512;1;0.00;15.07.2026
+CLIENT;7;orlova;Eg7ZFULnEuJkx5e5;6b095af3a555a77f4956446baf76022852c14be172525d08f0078ea5082d403f;Орлова Светлана Петровна;+375291457823;1;15.00;09.11.2025
+CLIENT;8;bogdan;hWbqaCS2p2fimzC9;0aaf1f3f7cc8ef41d8749b084b2f8b90e4f1b402f5fd378cfe5ce7cb15d66ff7;Богданович Павел Олегович;+375445632190;1;3.00;28.08.2026
+CLIENT;9;melnik;56HtXmgGEab7Neau;72d69c2ba2c522bf9e56a9355d3ba84c77a7f76035e45f92e59f7db2c4ef179f;Мельник Юлия Александровна;+375293347716;1;7.00;11.02.2026
+CLIENT;10;sokolova;ASoxQR3o5MBtFGHv;19ec0777e15ed70f03d479b624fb6274706e95c67bc44354a5d9e4f06c4c23e3;Соколова Ирина Васильевна;+375336679034;0;0.00;30.09.2026
+MANAGER;11;romanova;MBJvhqqAtfi6zL6z;07bc956f0d337ab2c506a1644c5bcb111e403e720acb09860e99d255d9a5b578;Романова Вера Игоревна;+375297781265;1;Менеджер смены;15.04.2026
